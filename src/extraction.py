@@ -37,12 +37,29 @@ def extract_requirements(enquiry):
     else:
         urgency = "Not specified"
 
+    
     # 3. Budget detection
     budget_pattern = r"(₹|rs\.?|inr|\$|budget of)\s?\d+"
 
-    budget_mentioned = bool(
-        re.search(budget_pattern, text)
+    budget_confirmation_keywords = [
+        "budget approved",
+        "budget is approved",
+        "budget confirmed",
+        "budget is confirmed",
+        "budget available",
+        "budget is available",
+        "budget allocated",
+        "funding approved"
+    ]
+
+    budget_mentioned = (
+        bool(re.search(budget_pattern, text))
+        or any(
+            phrase in text
+            for phrase in budget_confirmation_keywords
+        )
     )
+
 
     # 4. Requirement completeness
     requirement_keywords = [
