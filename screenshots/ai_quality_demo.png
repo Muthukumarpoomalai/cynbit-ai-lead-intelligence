@@ -1,7 +1,0 @@
-Copy-Item "C:\Users\muthu\OneDrive\Pictures\Screenshots\Screenshot 2026-12-02 121624.png" ".\screenshots\1_customer_enquiry.png"
-
-Copy-Item "C:\Users\muthu\OneDrive\Pictures\Screenshots\Screenshot 2026-12-02 121634.png" ".\screenshots\2_analysis_results.png"
-
-Copy-Item "C:\Users\muthu\OneDrive\Pictures\Screenshots\Screenshot 2026-12-02 121645.png" ".\screenshots\3_lead_scoring.png"
-
-Copy-Item "C:\Users\muthu\OneDrive\Pictures\Screenshots\Screenshot 2026-12-02 121652.png" ".\screenshots\4_response_quality.png"
