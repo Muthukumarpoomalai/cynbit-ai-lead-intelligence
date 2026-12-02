@@ -1,0 +1,52 @@
+
+lead_id,enquiry_text,service_category,industry,urgency,budget_mentioned,requirements_complete
+L001,Need an AI chatbot for customer support,AI Automation,Healthcare,High,No,Yes
+L002,Want to automate customer email responses,AI Automation,Retail,Medium,No,Yes
+L003,Looking for an AI voice agent for appointment booking,AI Automation,Healthcare,High,Yes,Yes
+L004,Need an intelligent document processing system,AI Automation,Finance,Medium,Yes,Yes
+L005,Want to build an autonomous AI assistant,AI Automation,Technology,High,No,Yes
+L006,Need an LLM powered customer support solution,AI Automation,Ecommerce,Medium,Yes,Yes
+L007,Looking for workflow automation using AI,AI Automation,Manufacturing,Low,No,No
+L008,Need chatbot integration with our CRM,AI Automation,Real Estate,High,Yes,Yes
+L009,Want an AI assistant to answer customer queries,AI Automation,Education,Medium,No,Yes
+L010,Need AI powered lead qualification,AI Automation,Technology,High,Yes,Yes
+L011,Need an ecommerce website with payment integration,Software Development,Retail,High,Yes,Yes
+L012,Want to develop a mobile application,Software Development,Healthcare,Medium,Yes,Yes
+L013,Looking for custom web application development,Software Development,Technology,High,No,Yes
+L014,Need a backend API for our application,Software Development,Technology,Medium,No,Yes
+L015,Want to build a customer management portal,Software Development,Finance,Medium,Yes,Yes
+L016,Need a responsive business website,Software Development,Education,Low,No,Yes
+L017,Looking for full stack application development,Software Development,Technology,High,Yes,Yes
+L018,Need an online booking platform,Software Development,Hospitality,Medium,Yes,Yes
+L019,Want to modernize our existing web application,Software Development,Technology,Low,No,No
+L020,Need a custom software solution for our business,Software Development,Manufacturing,High,Yes,Yes
+L021,Need to migrate our application to AWS,Cloud Infrastructure,Technology,High,Yes,Yes
+L022,Looking for Azure cloud deployment,Cloud Infrastructure,Finance,Medium,No,Yes
+L023,Need cloud infrastructure monitoring,Cloud Infrastructure,Technology,High,Yes,Yes
+L024,Want to migrate our servers to the cloud,Cloud Infrastructure,Healthcare,Medium,No,Yes
+L025,Need Docker and Kubernetes deployment,Cloud Infrastructure,Technology,High,Yes,Yes
+L026,Looking for cloud cost optimization,Cloud Infrastructure,Retail,Low,No,Yes
+L027,Need CI CD pipeline setup,Cloud Infrastructure,Technology,Medium,Yes,Yes
+L028,Want secure cloud infrastructure for our company,Cloud Infrastructure,Finance,High,Yes,Yes
+L029,Need AWS DevOps automation,Cloud Infrastructure,Technology,Medium,No,Yes
+L030,Looking for cloud infrastructure consulting,Cloud Infrastructure,Education,Low,No,No
+L031,Need SEO services to improve website ranking,Digital Marketing,Retail,Medium,Yes,Yes
+L032,Want to run Google advertising campaigns,Digital Marketing,Ecommerce,High,Yes,Yes
+L033,Looking for social media marketing services,Digital Marketing,Hospitality,Medium,No,Yes
+L034,Need help with digital marketing strategy,Digital Marketing,Healthcare,Low,No,No
+L035,Want to improve organic website traffic,Digital Marketing,Education,Medium,Yes,Yes
+L036,Need performance marketing for product sales,Digital Marketing,Retail,High,Yes,Yes
+L037,Looking for technical SEO optimization,Digital Marketing,Technology,Medium,No,Yes
+L038,Need Google Ads campaign management,Digital Marketing,Ecommerce,High,Yes,Yes
+L039,Want to improve our online brand visibility,Digital Marketing,Real Estate,Low,No,Yes
+L040,Need conversion rate optimization services,Digital Marketing,Retail,Medium,Yes,Yes
+L041,Need general business technology consultation,Other,Technology,Low,No,No
+L042,Looking for IT support services,Other,Healthcare,Medium,No,Yes
+L043,Need help selecting suitable business software,Other,Manufacturing,Low,No,No
+L044,Want to discuss a technology partnership,Other,Technology,Medium,No,No
+L045,Looking for general IT consulting,Other,Finance,Low,No,Yes
+L046,Need technical guidance for a new business,Other,Retail,Low,No,No
+L047,Want information about your company services,Other,Education,Low,No,No
+L048,Need help with an unspecified technical project,Other,Technology,Medium,No,No
+L049,Looking for software consulting services,Other,Manufacturing,Medium,Yes,No
+L050,Want to explore possible technology solutions,Other,Healthcare,Low,No,No

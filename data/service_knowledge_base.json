@@ -1,0 +1,18 @@
+[
+    {
+        "service": "AI Automation",
+        "description": "AI chatbots, autonomous AI agents, LLM automation, voice agents and CRM automation."
+    },
+    {
+        "service": "Software Development",
+        "description": "Custom web applications, mobile applications, backend APIs and full-stack software development."
+    },
+    {
+        "service": "Cloud Infrastructure",
+        "description": "Cloud deployment, AWS, Azure, DevOps, infrastructure monitoring and cloud migration."
+    },
+    {
+        "service": "Digital Marketing",
+        "description": "Technical SEO, performance advertising, Google Ads, social media marketing and funnel optimization."
+    }
+]
