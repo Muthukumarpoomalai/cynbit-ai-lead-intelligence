@@ -54,16 +54,11 @@ Streamlit Dashboard
 4. Digital Marketing
 5. Other / Unclassified
 
-## Machine Learning Model
+## Live Demo
 
-The classification model uses TF-IDF vectorization and Logistic Regression.
+[Open AI-Powered Lead Intelligence Application](https://cynbit-ai-lead-intelligence-4l3b3lxgji2sttsptebz2d.streamlit.app/)
 
-- Dataset: 50 synthetic customer enquiries.
-- Training/testing split: 80:20.
-- Initial test accuracy: 70%.
-- Model persistence: Joblib.
-
-**Note:** The dataset is small and synthetic. The reported accuracy is preliminary and does not establish real-world performance.
+**GitHub Repository:** https://github.com/Muthukumarpoomalai/cynbit-ai-lead-intelligence
 
 ## Lead Scoring
 
