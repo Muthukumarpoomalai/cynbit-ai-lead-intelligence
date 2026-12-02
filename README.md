@@ -54,6 +54,18 @@ Streamlit Dashboard
 4. Digital Marketing
 5. Other / Unclassified
 
+## Machine Learning Model
+
+The classification model uses TF-IDF vectorization and Logistic Regression.
+
+- Dataset: 250 synthetic customer enquiries.
+- Categories: 5, with 50 records per category.
+- Training/testing split: 80:20 stratified split.
+- Test accuracy: 90% (50 held-out test records).
+- Model persistence: Joblib.
+
+**Note:** The dataset is synthetic. The reported accuracy represents prototype evaluation and does not establish real-world performance.
+
 ## Live Demo
 
 [Open AI-Powered Lead Intelligence Application](https://cynbit-ai-lead-intelligence-4l3b3lxgji2sttsptebz2d.streamlit.app/)
@@ -151,7 +163,7 @@ It also checks empty or unrelated proposed responses and recommends human review
 
 ## Limitations
 
-- Uses a small synthetic dataset.
+- Uses a synthetic dataset of 250 records and requires validation with real-world       enquiries.
 - Classification performance requires further validation.
 - Requirement extraction uses keyword-based rules.
 - Lead scoring is rule-based, not a trained conversion model.
