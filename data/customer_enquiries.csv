@@ -1,4 +1,3 @@
-
 lead_id,enquiry_text,service_category,industry,urgency,budget_mentioned,requirements_complete
 L001,Need an AI chatbot for customer support,AI Automation,Healthcare,High,No,Yes
 L002,Want to automate customer email responses,AI Automation,Retail,Medium,No,Yes
@@ -50,3 +49,203 @@ L047,Want information about your company services,Other,Education,Low,No,No
 L048,Need help with an unspecified technical project,Other,Technology,Medium,No,No
 L049,Looking for software consulting services,Other,Manufacturing,Medium,Yes,No
 L050,Want to explore possible technology solutions,Other,Healthcare,Low,No,No
+L051,We need an AI chatbot to handle customer questions on our website.,AI Automation,Unknown,Medium,No,No
+L052,Looking for an AI agent to automate our sales follow-ups.,AI Automation,Unknown,Medium,No,No
+L053,We want to automate invoice processing using artificial intelligence.,AI Automation,Unknown,Medium,No,No
+L054,Need an intelligent virtual assistant for customer support.,AI Automation,Unknown,Medium,No,No
+L055,Our team wants to automate repetitive email responses using AI.,AI Automation,Unknown,Medium,No,No
+L056,We need an AI system to qualify incoming sales leads.,AI Automation,Unknown,Medium,No,No
+L057,Looking for chatbot integration with our CRM platform.,AI Automation,Unknown,Medium,No,No
+L058,We want an AI voice assistant to answer customer calls.,AI Automation,Unknown,Medium,No,No
+L059,Need automation for extracting information from business documents.,AI Automation,Unknown,Medium,No,No
+L060,We want to build an AI assistant for employee queries.,AI Automation,Unknown,Medium,No,No
+L061,Our company needs automated appointment scheduling using AI.,AI Automation,Unknown,Medium,No,No
+L062,Looking for an AI solution to process customer feedback.,AI Automation,Unknown,Medium,No,No
+L063,We need an intelligent agent to manage support tickets.,AI Automation,Unknown,Medium,No,No
+L064,Want to automate data entry using machine learning.,AI Automation,Unknown,Medium,No,No
+L065,Need an AI chatbot for product recommendations.,AI Automation,Unknown,Medium,No,No
+L066,We are planning to automate our recruitment screening process.,AI Automation,Unknown,Medium,No,No
+L067,Looking for AI-powered workflow automation for our business.,AI Automation,Unknown,Medium,No,No
+L068,Need a virtual assistant to manage customer enquiries.,AI Automation,Unknown,Medium,No,No
+L069,We want to integrate an AI assistant into our internal portal.,AI Automation,Unknown,Medium,No,No
+L070,Our business needs automated lead qualification.,AI Automation,Unknown,Medium,No,No
+L071,We need an AI solution for handling routine customer requests.,AI Automation,Unknown,Medium,No,No
+L072,Looking for an autonomous agent to update CRM records.,AI Automation,Unknown,Medium,No,No
+L073,Want to automate report generation using AI.,AI Automation,Unknown,Medium,No,No
+L074,Need an AI-powered assistant for booking management.,AI Automation,Unknown,Medium,No,No
+L075,We want to use AI to classify incoming customer messages.,AI Automation,Unknown,Medium,No,No
+L076,Looking for an intelligent chatbot for an education platform.,AI Automation,Unknown,Medium,No,No
+L077,Need AI automation for processing insurance claims.,AI Automation,Unknown,Medium,No,No
+L078,We want an AI agent to assist our operations team.,AI Automation,Unknown,Medium,No,No
+L079,Looking to automate document summarization using AI.,AI Automation,Unknown,Medium,No,No
+L080,Need a conversational AI solution for our mobile application.,AI Automation,Unknown,Medium,No,No
+L081,We want AI to automate order status enquiries.,AI Automation,Unknown,Medium,No,No
+L082,Looking for an AI assistant that can search company documents.,AI Automation,Unknown,Medium,No,No
+L083,Need automated responses for common customer questions.,AI Automation,Unknown,Medium,No,No
+L084,We want to build an AI agent for internal business workflows.,AI Automation,Unknown,Medium,No,No
+L085,Looking for AI-based email classification and routing.,AI Automation,Unknown,Medium,No,No
+L086,Need an AI chatbot connected to our customer database.,AI Automation,Unknown,Medium,No,No
+L087,We want to automate meeting summaries using AI.,AI Automation,Unknown,Medium,No,No
+L088,Looking for an AI solution to reduce manual support work.,AI Automation,Unknown,Medium,No,No
+L089,Need an intelligent assistant for our healthcare website.,AI Automation,Unknown,Medium,No,No
+L090,We want to automate customer onboarding using AI.,AI Automation,Unknown,Medium,No,No
+L091,We need a custom website for our online business.,Software Development,Unknown,Medium,No,No
+L092,Looking for developers to build an Android mobile application.,Software Development,Unknown,Medium,No,No
+L093,Need a web application with user login and dashboard.,Software Development,Unknown,Medium,No,No
+L094,We want to develop a custom inventory management system.,Software Development,Unknown,Medium,No,No
+L095,Looking for backend API development for our platform.,Software Development,Unknown,Medium,No,No
+L096,Need a mobile app for online appointment booking.,Software Development,Unknown,Medium,No,No
+L097,We want to build an e-commerce application.,Software Development,Unknown,Medium,No,No
+L098,Need a custom CRM application for our sales team.,Software Development,Unknown,Medium,No,No
+L099,Looking for full-stack developers for a business portal.,Software Development,Unknown,Medium,No,No
+L100,We need a website redesign with modern features.,Software Development,Unknown,Medium,No,No
+L101,Want to develop a school management application.,Software Development,Unknown,Medium,No,No
+L102,Need a customer management web platform.,Software Development,Unknown,Medium,No,No
+L103,Looking for a developer to build REST APIs.,Software Development,Unknown,Medium,No,No
+L104,We want a custom billing and invoicing application.,Software Development,Unknown,Medium,No,No
+L105,Need a mobile application for food delivery.,Software Development,Unknown,Medium,No,No
+L106,Looking for software development for a logistics platform.,Software Development,Unknown,Medium,No,No
+L107,We need a responsive website for our company.,Software Development,Unknown,Medium,No,No
+L108,Want to create a project management application.,Software Development,Unknown,Medium,No,No
+L109,Need a web portal for managing employee records.,Software Development,Unknown,Medium,No,No
+L110,Looking for custom software to manage our operations.,Software Development,Unknown,Medium,No,No
+L111,We want to build a subscription-based web application.,Software Development,Unknown,Medium,No,No
+L112,Need frontend and backend development for our startup.,Software Development,Unknown,Medium,No,No
+L113,Looking for an application to manage hospital records.,Software Development,Unknown,Medium,No,No
+L114,We need a secure customer registration platform.,Software Development,Unknown,Medium,No,No
+L115,Want to develop a job portal website.,Software Development,Unknown,Medium,No,No
+L116,Need a mobile app for tracking delivery orders.,Software Development,Unknown,Medium,No,No
+L117,Looking for custom software for our retail store.,Software Development,Unknown,Medium,No,No
+L118,We want to integrate payment functionality into our website.,Software Development,Unknown,Medium,No,No
+L119,Need a dashboard application for business analytics.,Software Development,Unknown,Medium,No,No
+L120,Looking for a developer to build a booking platform.,Software Development,Unknown,Medium,No,No
+L121,We need a web application for managing projects.,Software Development,Unknown,Medium,No,No
+L122,Want to develop a travel booking application.,Software Development,Unknown,Medium,No,No
+L123,Need a custom learning management system.,Software Development,Unknown,Medium,No,No
+L124,Looking for API integration for our existing application.,Software Development,Unknown,Medium,No,No
+L125,We want to build a marketplace website.,Software Development,Unknown,Medium,No,No
+L126,Need a software solution for managing customer records.,Software Development,Unknown,Medium,No,No
+L127,Looking for a cross-platform mobile application.,Software Development,Unknown,Medium,No,No
+L128,We need a website with an admin management panel.,Software Development,Unknown,Medium,No,No
+L129,Want to develop a custom fintech application.,Software Development,Unknown,Medium,No,No
+L130,Need software development support for our new product.,Software Development,Unknown,Medium,No,No
+L131,We need to migrate our application to AWS cloud.,Cloud Infrastructure,Unknown,Medium,No,No
+L132,Looking for Azure infrastructure setup and configuration.,Cloud Infrastructure,Unknown,Medium,No,No
+L133,Need help deploying our application using Docker.,Cloud Infrastructure,Unknown,Medium,No,No
+L134,We want to implement a CI/CD pipeline for our software.,Cloud Infrastructure,Unknown,Medium,No,No
+L135,Looking for Kubernetes deployment support.,Cloud Infrastructure,Unknown,Medium,No,No
+L136,Need cloud server monitoring and maintenance.,Cloud Infrastructure,Unknown,Medium,No,No
+L137,We want to move our database to a cloud platform.,Cloud Infrastructure,Unknown,Medium,No,No
+L138,Looking for AWS cost optimization services.,Cloud Infrastructure,Unknown,Medium,No,No
+L139,Need assistance setting up cloud infrastructure.,Cloud Infrastructure,Unknown,Medium,No,No
+L140,We want to automate application deployment.,Cloud Infrastructure,Unknown,Medium,No,No
+L141,Need DevOps support for our development team.,Cloud Infrastructure,Unknown,Medium,No,No
+L142,Looking to host our website on a scalable cloud server.,Cloud Infrastructure,Unknown,Medium,No,No
+L143,We need backup and disaster recovery solutions.,Cloud Infrastructure,Unknown,Medium,No,No
+L144,Looking for cloud security configuration.,Cloud Infrastructure,Unknown,Medium,No,No
+L145,Need help configuring virtual machines on Azure.,Cloud Infrastructure,Unknown,Medium,No,No
+L146,We want to containerize our existing application.,Cloud Infrastructure,Unknown,Medium,No,No
+L147,Looking for infrastructure monitoring tools.,Cloud Infrastructure,Unknown,Medium,No,No
+L148,Need support migrating our servers to the cloud.,Cloud Infrastructure,Unknown,Medium,No,No
+L149,We want to set up automated cloud backups.,Cloud Infrastructure,Unknown,Medium,No,No
+L150,Need a scalable infrastructure for our web application.,Cloud Infrastructure,Unknown,Medium,No,No
+L151,Looking for server configuration and management.,Cloud Infrastructure,Unknown,Medium,No,No
+L152,We need to deploy microservices using Kubernetes.,Cloud Infrastructure,Unknown,Medium,No,No
+L153,Want to implement infrastructure as code.,Cloud Infrastructure,Unknown,Medium,No,No
+L154,Need cloud storage configuration for our company.,Cloud Infrastructure,Unknown,Medium,No,No
+L155,Looking for AWS Lambda deployment support.,Cloud Infrastructure,Unknown,Medium,No,No
+L156,We want to improve our cloud infrastructure reliability.,Cloud Infrastructure,Unknown,Medium,No,No
+L157,Need assistance with domain and server configuration.,Cloud Infrastructure,Unknown,Medium,No,No
+L158,Looking for DevOps automation for our projects.,Cloud Infrastructure,Unknown,Medium,No,No
+L159,We need a secure cloud environment for our data.,Cloud Infrastructure,Unknown,Medium,No,No
+L160,Want to configure load balancing for our application.,Cloud Infrastructure,Unknown,Medium,No,No
+L161,Need help with cloud database performance.,Cloud Infrastructure,Unknown,Medium,No,No
+L162,Looking for continuous integration and deployment setup.,Cloud Infrastructure,Unknown,Medium,No,No
+L163,We want to migrate our business systems to Azure.,Cloud Infrastructure,Unknown,Medium,No,No
+L164,Need cloud architecture planning for our startup.,Cloud Infrastructure,Unknown,Medium,No,No
+L165,Looking for managed cloud infrastructure services.,Cloud Infrastructure,Unknown,Medium,No,No
+L166,We need monitoring and alerts for our cloud servers.,Cloud Infrastructure,Unknown,Medium,No,No
+L167,Want to configure a production environment on AWS.,Cloud Infrastructure,Unknown,Medium,No,No
+L168,Need help with Kubernetes cluster management.,Cloud Infrastructure,Unknown,Medium,No,No
+L169,Looking for cloud infrastructure scaling solutions.,Cloud Infrastructure,Unknown,Medium,No,No
+L170,We want to improve our deployment process using DevOps.,Cloud Infrastructure,Unknown,Medium,No,No
+L171,We need SEO services to improve our website ranking.,Digital Marketing,Unknown,Medium,No,No
+L172,Looking for Google Ads campaign management.,Digital Marketing,Unknown,Medium,No,No
+L173,Want to increase traffic through digital marketing.,Digital Marketing,Unknown,Medium,No,No
+L174,Need social media marketing for our business.,Digital Marketing,Unknown,Medium,No,No
+L175,We want to improve our website search visibility.,Digital Marketing,Unknown,Medium,No,No
+L176,Looking for a performance marketing agency.,Digital Marketing,Unknown,Medium,No,No
+L177,Need help managing Facebook and Instagram advertisements.,Digital Marketing,Unknown,Medium,No,No
+L178,We want to generate leads through online campaigns.,Digital Marketing,Unknown,Medium,No,No
+L179,Looking for content marketing services.,Digital Marketing,Unknown,Medium,No,No
+L180,Need technical SEO improvements for our website.,Digital Marketing,Unknown,Medium,No,No
+L181,We want to run Google search advertising campaigns.,Digital Marketing,Unknown,Medium,No,No
+L182,Looking for social media account management.,Digital Marketing,Unknown,Medium,No,No
+L183,Need a digital marketing strategy for our startup.,Digital Marketing,Unknown,Medium,No,No
+L184,We want to improve conversion rates on our website.,Digital Marketing,Unknown,Medium,No,No
+L185,Looking for email marketing campaign support.,Digital Marketing,Unknown,Medium,No,No
+L186,Need keyword research and SEO optimization.,Digital Marketing,Unknown,Medium,No,No
+L187,We want to promote our products through online advertising.,Digital Marketing,Unknown,Medium,No,No
+L188,Looking for influencer marketing services.,Digital Marketing,Unknown,Medium,No,No
+L189,Need help creating marketing funnels.,Digital Marketing,Unknown,Medium,No,No
+L190,We want to increase brand awareness online.,Digital Marketing,Unknown,Medium,No,No
+L191,Looking for PPC campaign optimization.,Digital Marketing,Unknown,Medium,No,No
+L192,Need SEO content writing for our website.,Digital Marketing,Unknown,Medium,No,No
+L193,We want to improve engagement on social media.,Digital Marketing,Unknown,Medium,No,No
+L194,Looking for online marketing for our ecommerce store.,Digital Marketing,Unknown,Medium,No,No
+L195,Need Google Analytics setup and reporting.,Digital Marketing,Unknown,Medium,No,No
+L196,We want to attract more customers through search engines.,Digital Marketing,Unknown,Medium,No,No
+L197,Looking for a social media advertising strategy.,Digital Marketing,Unknown,Medium,No,No
+L198,Need digital marketing support for a product launch.,Digital Marketing,Unknown,Medium,No,No
+L199,We want to optimize our paid advertising budget.,Digital Marketing,Unknown,Medium,No,No
+L200,Looking for website traffic growth strategies.,Digital Marketing,Unknown,Medium,No,No
+L201,Need local SEO services for our business.,Digital Marketing,Unknown,Medium,No,No
+L202,We want to run Instagram promotional campaigns.,Digital Marketing,Unknown,Medium,No,No
+L203,Looking for marketing automation and email campaigns.,Digital Marketing,Unknown,Medium,No,No
+L204,Need help with online reputation management.,Digital Marketing,Unknown,Medium,No,No
+L205,We want to generate qualified leads using advertising.,Digital Marketing,Unknown,Medium,No,No
+L206,Looking for YouTube advertising services.,Digital Marketing,Unknown,Medium,No,No
+L207,Need a marketing strategy for our new website.,Digital Marketing,Unknown,Medium,No,No
+L208,We want to improve organic search traffic.,Digital Marketing,Unknown,Medium,No,No
+L209,Looking for conversion rate optimization services.,Digital Marketing,Unknown,Medium,No,No
+L210,Need digital advertising for our retail business.,Digital Marketing,Unknown,Medium,No,No
+L211,We need general business consulting services.,Other,Unknown,Medium,No,No
+L212,Looking for advice on improving our company operations.,Other,Unknown,Medium,No,No
+L213,Need assistance with employee training programs.,Other,Unknown,Medium,No,No
+L214,We want help preparing a business proposal.,Other,Unknown,Medium,No,No
+L215,Looking for accounting and financial consulting.,Other,Unknown,Medium,No,No
+L216,Need legal guidance for our new business.,Other,Unknown,Medium,No,No
+L217,We want to conduct market research for a new product.,Other,Unknown,Medium,No,No
+L218,Looking for recruitment and staffing services.,Other,Unknown,Medium,No,No
+L219,Need help with office administration processes.,Other,Unknown,Medium,No,No
+L220,We want to organize a corporate training program.,Other,Unknown,Medium,No,No
+L221,Looking for customer survey and feedback services.,Other,Unknown,Medium,No,No
+L222,Need assistance with business documentation.,Other,Unknown,Medium,No,No
+L223,We want to explore partnership opportunities.,Other,Unknown,Medium,No,No
+L224,Looking for branding consultation for our company.,Other,Unknown,Medium,No,No
+L225,Need support with business process documentation.,Other,Unknown,Medium,No,No
+L226,We want to conduct competitor market research.,Other,Unknown,Medium,No,No
+L227,Looking for project management consulting.,Other,Unknown,Medium,No,No
+L228,Need assistance with employee performance evaluation.,Other,Unknown,Medium,No,No
+L229,We want to prepare a company business plan.,Other,Unknown,Medium,No,No
+L230,Looking for financial planning services.,Other,Unknown,Medium,No,No
+L231,Need help organizing a corporate event.,Other,Unknown,Medium,No,No
+L232,We want consulting for expanding our business.,Other,Unknown,Medium,No,No
+L233,Looking for quality management consulting.,Other,Unknown,Medium,No,No
+L234,Need assistance with vendor management.,Other,Unknown,Medium,No,No
+L235,We want to understand customer market preferences.,Other,Unknown,Medium,No,No
+L236,Looking for training materials for our employees.,Other,Unknown,Medium,No,No
+L237,Need help with business compliance documentation.,Other,Unknown,Medium,No,No
+L238,We want to improve our internal management process.,Other,Unknown,Medium,No,No
+L239,Looking for professional translation services.,Other,Unknown,Medium,No,No
+L240,Need support with customer satisfaction surveys.,Other,Unknown,Medium,No,No
+L241,We want to plan a new business strategy.,Other,Unknown,Medium,No,No
+L242,Looking for HR consulting services.,Other,Unknown,Medium,No,No
+L243,Need help preparing project documentation.,Other,Unknown,Medium,No,No
+L244,We want to conduct an employee engagement survey.,Other,Unknown,Medium,No,No
+L245,Looking for procurement consulting support.,Other,Unknown,Medium,No,No
+L246,Need assistance with business process improvement.,Other,Unknown,Medium,No,No
+L247,We want to evaluate a new market opportunity.,Other,Unknown,Medium,No,No
+L248,Looking for administrative support services.,Other,Unknown,Medium,No,No
+L249,Need help with corporate policy documentation.,Other,Unknown,Medium,No,No
+L250,We want general consulting for our organization.,Other,Unknown,Medium,No,No
