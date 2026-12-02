@@ -181,3 +181,17 @@ It also checks empty or unrelated proposed responses and recommends human review
 **Author:** Muthukumar P
 
 This project is an assessment-level proof of concept developed using synthetic data. It does not use private Cynbit customer data or claim integration with existing company systems.
+
+## 📸 Project Screenshots
+
+### 1. Customer Enquiry
+![Customer Enquiry](screenshots/1_customer_enquiry.png)
+
+### 2. Analysis Results
+![Analysis Results](screenshots/2_analysis_results.png)
+
+### 3. Lead Scoring
+![Lead Scoring](screenshots/3_lead_scoring.png)
+
+### 4. Response Quality Assurance
+![Response Quality](screenshots/4_response_quality.png)
